@@ -1,0 +1,38 @@
+# AlexPack Configuration (Paper Server Edition)
+
+# Resource pack hosting
+server:
+  # Port for the embedded HTTP server (if already in use, automatically falls back to the next free port)
+  port: 18888
+  # Public URL used by clients to download the resource pack
+  public-url: "http://127.0.0.1:18888/pack.zip"
+
+# Options for Java Edition players
+java-pack:
+  enabled: true
+  send-on-join: true
+  delay-ticks: 20
+  prompt: "&fPlease accept the server resource pack to see all custom models and textures!"
+  required: true
+  kick-message: "&#FF0000You must accept the server resource pack to play!\n&7Please enable Server Resource Packs in your server list settings."
+  kick-message-failed: "&#FF0000Failed to download the resource pack!\n&7Please try again or check your internet connection."
+
+# Options for Bedrock Edition players (GeyserMC)
+bedrock-pack:
+  enabled: true
+  send-on-join: true
+  reload-warning: "&a[AlexPack] &fThe server resource pack has been updated! Since you are on Bedrock, please reconnect to see the new textures."
+
+# Automatic monitoring of the mixer folder
+watcher:
+  # If false, waits for a server restart or a manual /alexpack reload / /alexpack merge
+  enabled: true
+  debounce-ms: 2000
+
+# Automatic detection of AlexPack on a Velocity proxy:
+# If this server is behind a Velocity proxy running AlexPack, the Paper plugin disables itself to avoid conflicts
+proxy-check:
+  disable-if-proxy-detected: true
+
+debug: false
+primary-metadata-pack: ""
