@@ -25,6 +25,20 @@
 
 ---
 
+## 📸 Preview
+
+<p align="center">
+  <img src="assets/screenshots/prompt_screen.png" alt="Resource Pack Prompt Screen" width="760" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/status_chat.png" alt="AlexPack Status Output" width="580" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/console_merge.png" alt="Automatic Merger & Live Watcher Console" width="760" />
+</p>
+
+---
+
 ## 🛡️ Architecture & Proxy Conflict Resolution
 
 AlexPack is organized into two platform editions sharing 1:1 identical core merging and distribution logic:
